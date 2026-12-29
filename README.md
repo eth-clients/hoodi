@@ -59,6 +59,7 @@ Selecting your relays can be an important decision for some stakers. You should 
 | [Titan](https://hoodi.titanrelay.xyz/) | `https://0xaa58208899c6105603b74396734a6263cc7d947f444f396a90f7b7d3e65d102aec7e5e5291b27e08d02c50a050825c2f@hoodi.titanrelay.xyz` |
 | [Aestus](https://hoodi.aestus.live/) | `https://0x98f0ef62f00780cf8eb06701a7d22725b9437d4768bb19b363e882ae87129945ec206ec2dc16933f31d983f8225772b6@hoodi.aestus.live` |
 | [Ultra Sound](https://relay-hoodi.ultrasound.money) | `https://0xb1559beef7b5ba3127485bbbb090362d9f497ba64e177ee2c8e7db74746306efad687f2cf8574e38d70067d40ef136dc@relay-hoodi.ultrasound.money` |
+| [Zeus](https://hoodi.zeusrelay.xyz/) | `https://0x954b4a7d57af462ee2f1f46332b75fac6e293a1e806188775262bdc85cf7d70609b74a93898f95b510e812aa98b0cf7c@hoodi.zeusrelay.xyz` |
 
 ### Resources
 
