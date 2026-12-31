@@ -48,7 +48,7 @@ Meet `--hoodi`, the second long-standing, merged-from-genesis, public Ethereum t
 * DNS based discovery: `hoodi.ethdisco.net`, i.e: `all.hoodi.ethdisco.net`,`snap.hoodi.ethdisco.net`
 
 ### MEV relay list for Hoodi testnet
-Here is a list of MEV relays for the Ethereum Holesky test network. To add one to your mev-boost configuration, simply copy and paste the Relay URL in your -relays flag value. You can add multiple relays comma-separated to the -relays flag, like this: -relays https://relay1,https://relay2. If you are using multiple relays, the current algorithm for mev-boost will select the relay that offers you the most profit.
+Here is a list of MEV relays and ePBS builders for the Ethereum Hoodi test network. Since the Glamsterdam fork, validator clients connect to them directly. To add one, copy its URL into the builder URL setting of your validator client, without the `0x...@` public key prefix used by mev-boost. You can add multiple URLs.
 
 Selecting your relays can be an important decision for some stakers. You should do your own diligence when selecting which relay you want to use.
 
