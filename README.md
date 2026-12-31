@@ -48,7 +48,7 @@ Meet `--hoodi`, the second long-standing, merged-from-genesis, public Ethereum t
 * DNS based discovery: `hoodi.ethdisco.net`, i.e: `all.hoodi.ethdisco.net`,`snap.hoodi.ethdisco.net`
 
 ### MEV relay list for Hoodi testnet
-Here is a list of MEV relays and ePBS builders for the Ethereum Hoodi test network. Since the Glamsterdam fork, validator clients connect to them directly. To add one, copy its URL into the builder URL setting of your validator client, without the `0x...@` public key prefix used by mev-boost. You can add multiple URLs.
+Here is a list of MEV relays for the Ethereum Holesky test network. To add one to your mev-boost configuration, simply copy and paste the Relay URL in your -relays flag value. You can add multiple relays comma-separated to the -relays flag, like this: -relays https://relay1,https://relay2. If you are using multiple relays, the current algorithm for mev-boost will select the relay that offers you the most profit.
 
 Selecting your relays can be an important decision for some stakers. You should do your own diligence when selecting which relay you want to use.
 
@@ -59,7 +59,7 @@ Selecting your relays can be an important decision for some stakers. You should 
 | [Titan](https://hoodi.titanrelay.xyz/) | `https://0xaa58208899c6105603b74396734a6263cc7d947f444f396a90f7b7d3e65d102aec7e5e5291b27e08d02c50a050825c2f@hoodi.titanrelay.xyz` |
 | [Aestus](https://hoodi.aestus.live/) | `https://0x98f0ef62f00780cf8eb06701a7d22725b9437d4768bb19b363e882ae87129945ec206ec2dc16933f31d983f8225772b6@hoodi.aestus.live` |
 | [Ultra Sound](https://relay-hoodi.ultrasound.money) | `https://0xb1559beef7b5ba3127485bbbb090362d9f497ba64e177ee2c8e7db74746306efad687f2cf8574e38d70067d40ef136dc@relay-hoodi.ultrasound.money` |
-| [nflaig](https://builder-hoodi.nflaig.dev/) (trustless bids only) | `https://builder-hoodi.nflaig.dev` |
+| [nflaig](https://builder-hoodi.nflaig.dev/) | `https://builder-hoodi.nflaig.dev` |
 
 ### Resources
 
